@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|solutionrelative:VACA\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\Greedy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|solutionrelative:VACA\\Greedy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\Greedy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|solutionrelative:VACA\\Greedy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\HighDensity.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|solutionrelative:VACA\\HighDensity.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\HighDensity.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|solutionrelative:VACA\\HighDensity.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\RingVaccination.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|solutionrelative:VACA\\RingVaccination.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\RingVaccination.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|solutionrelative:VACA\\RingVaccination.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\RandomVaccination.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|solutionrelative:VACA\\RandomVaccination.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\RandomVaccination.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|solutionrelative:VACA\\RandomVaccination.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\Strategy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|solutionrelative:VACA\\Strategy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\Grid.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|solutionrelative:VACA\\Grid.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\Grid.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{68B5F125-6994-4DA0-824A-4ED15090A427}|VACA\\VACA.vcxproj|solutionrelative:VACA\\Grid.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Greedy.h",
+              "DocumentMoniker": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\Greedy.h",
+              "RelativeDocumentMoniker": "VACA\\Greedy.h",
+              "ToolTip": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\Greedy.h",
+              "RelativeToolTip": "VACA\\Greedy.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-02T08:54:21.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Greedy.cpp",
+              "DocumentMoniker": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\Greedy.cpp",
+              "RelativeDocumentMoniker": "VACA\\Greedy.cpp",
+              "ToolTip": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\Greedy.cpp",
+              "RelativeToolTip": "VACA\\Greedy.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-02T08:54:30.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\main.cpp",
+              "RelativeDocumentMoniker": "VACA\\main.cpp",
+              "ToolTip": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\main.cpp",
+              "RelativeToolTip": "VACA\\main.cpp",
+              "ViewState": "AgIAABoAAAAAAAAAAAAqwC8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-02T08:52:41.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HighDensity.cpp",
+              "DocumentMoniker": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\HighDensity.cpp",
+              "RelativeDocumentMoniker": "VACA\\HighDensity.cpp",
+              "ToolTip": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\HighDensity.cpp",
+              "RelativeToolTip": "VACA\\HighDensity.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-02T08:54:12.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HighDensity.h",
+              "DocumentMoniker": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\HighDensity.h",
+              "RelativeDocumentMoniker": "VACA\\HighDensity.h",
+              "ToolTip": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\HighDensity.h",
+              "RelativeToolTip": "VACA\\HighDensity.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-02T08:54:05.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RingVaccination.cpp",
+              "DocumentMoniker": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\RingVaccination.cpp",
+              "RelativeDocumentMoniker": "VACA\\RingVaccination.cpp",
+              "ToolTip": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\RingVaccination.cpp",
+              "RelativeToolTip": "VACA\\RingVaccination.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-02T08:53:54.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RingVaccination.h",
+              "DocumentMoniker": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\RingVaccination.h",
+              "RelativeDocumentMoniker": "VACA\\RingVaccination.h",
+              "ToolTip": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\RingVaccination.h",
+              "RelativeToolTip": "VACA\\RingVaccination.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-02T08:53:46.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RandomVaccination.cpp",
+              "DocumentMoniker": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\RandomVaccination.cpp",
+              "RelativeDocumentMoniker": "VACA\\RandomVaccination.cpp",
+              "ToolTip": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\RandomVaccination.cpp",
+              "RelativeToolTip": "VACA\\RandomVaccination.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-02T08:53:30.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RandomVaccination.h",
+              "DocumentMoniker": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\RandomVaccination.h",
+              "RelativeDocumentMoniker": "VACA\\RandomVaccination.h",
+              "ToolTip": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\RandomVaccination.h",
+              "RelativeToolTip": "VACA\\RandomVaccination.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-02T08:53:36.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Strategy.h",
+              "DocumentMoniker": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\Strategy.h",
+              "RelativeDocumentMoniker": "VACA\\Strategy.h",
+              "ToolTip": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\Strategy.h",
+              "RelativeToolTip": "VACA\\Strategy.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-02T08:53:13.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Grid.cpp",
+              "DocumentMoniker": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\Grid.cpp",
+              "RelativeDocumentMoniker": "VACA\\Grid.cpp",
+              "ToolTip": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\Grid.cpp",
+              "RelativeToolTip": "VACA\\Grid.cpp",
+              "ViewState": "AgIAADAAAAAAAAAAAAAqwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-02T08:53:00.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Grid.h",
+              "DocumentMoniker": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\Grid.h",
+              "RelativeDocumentMoniker": "VACA\\Grid.h",
+              "ToolTip": "C:\\Users\\Omen\\OneDrive - SRH\\Desktop\\CONWAYCODE\\VACA\\VACA\\Grid.h",
+              "RelativeToolTip": "VACA\\Grid.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-02T08:52:51.869Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
